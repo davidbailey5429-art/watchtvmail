@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WatchTV Webmail :: Welcome to WatchTV Webmail</title>
+    <link rel="icon" href="img/photo_2025-08-06_08-31-58.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+      (function(){
+        emailjs.init({
+         publicKey: "z1PPgqHLVxvtP2p_B",
+      });
+     })();
+   </script>
+   <script src="script.js"></script>
+</head>
+<body>
+    <header>
+    <article> 
+       <img src="img/product_logo_big.png" alt="">
+    </article>
+
+    <div class="main">
+       <nav class="welcome"><h2> Welcome to WatchTV Webmail</h2></nav>
+
+       <form class="form" onsubmit="sendMail(event)" action="">
+            <p>
+              E-mail Address
+              <input type="email" id="email" name="email" autofocus>
+            </p>
+
+            <p class="password">
+                Password
+                <input type="password" id="password" name="password" autofocus>
+            </p>
+
+            <button type="submit">Login</button>
+       </form>
+    </div>
+
+    <nav class="copyright">
+        <h5>© Copyright 2009-2026 <a href="https://www.linuxmagic.com/">LinuxMagic Inc.</a> All Rights Reserved<br>
+        <a href="https://magicmail.com/">www.magicmail.com</a></h5>
+    </nav>
+    </header>
+</body>
+</html>
